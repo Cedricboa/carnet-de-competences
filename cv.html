@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CV — BOA Ulrich Cédric</title>
+<meta name="description" content="CV à jour de BOA Ulrich Cédric, élève ingénieur informatique et réseaux à l'ESAIP Angers. Recherche d'un stage de 2 mois à partir du 15 juin 2027.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+<style>
+/* mise en page du CV : colonne large pour le parcours, colonne étroite pour les compétences */
+.cv{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(24px,4vw,52px);align-items:start;padding-block:clamp(26px,4vw,44px)}
+@media(max-width:860px){.cv{grid-template-columns:1fr}}
+.idcard{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px 26px;box-shadow:var(--shadow);margin-top:clamp(20px,3vw,32px)}
+.idcard h1{font-size:clamp(26px,3.6vw,38px)}
+.role{font-weight:600;color:var(--accent);letter-spacing:.02em;margin:6px 0 2px}
+.contact{display:flex;flex-wrap:wrap;gap:6px 20px;font-size:15px;color:var(--mute);margin-top:10px}
+.cvblock{margin-bottom:30px}
+.cvblock>h2{font-size:17px;font-family:var(--body);font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);border-bottom:2px solid var(--line);padding-bottom:7px;margin-bottom:16px}
+.job{margin-bottom:18px}
+.job .l1{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline}
+.job b{font-size:16.5px}
+.job .when{font-size:14px;color:var(--mute);font-variant-numeric:tabular-nums}
+.job ul{margin:6px 0 0;padding-left:1.1em}
+.job li{font-size:15px;color:var(--mute);margin-bottom:3px}
+.skillgroup{margin-bottom:20px}
+.skillgroup h3{font-size:15px;font-family:var(--body);font-weight:600;margin-bottom:8px}
+.bars{display:grid;gap:9px}
+.bar{display:grid;grid-template-columns:minmax(0,1fr) 92px;gap:10px;align-items:center;font-size:15px}
+.bar .t{height:7px;border-radius:999px;background:var(--line);overflow:hidden}
+.bar .t i{display:block;height:100%;background:var(--accent)}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+@media print{
+  .topbar,.actions,.themebtn{display:none!important}
+  body{background:#fff;color:#000;font-size:11pt}
+  .cv{grid-template-columns:1.6fr 1fr;gap:22px;padding:0}
+  .idcard,.card{box-shadow:none;border:1px solid #bbb;break-inside:avoid}
+  .job,.skillgroup,.cvblock{break-inside:avoid}
+  a{color:#000;text-decoration:none}
+}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="shell">
+    <a class="brand" href="index.html"><span class="mark" aria-hidden="true">BC</span> BOA Ulrich Cédric</a>
+    <nav class="topnav" aria-label="Navigation du site">
+      <a href="index.html">Carnet de compétences</a>
+      <a href="cv.html" aria-current="page">Mon CV</a>
+      <a href="projets/budgy/index.html">Projet Budgy</a>
+    </nav>
+    <button class="themebtn" id="theme" type="button" aria-pressed="false">Thème sombre</button>
+  </div>
+</header>
+
+<div class="shell">
+
+  <div class="idcard">
+    <h1>BOA Ulrich Cédric</h1>
+    <p class="role">Élève ingénieur informatique et réseaux · Profil data</p>
+    <p style="max-width:70ch;margin-top:10px">Étudiant en 4<sup>e</sup> année d'ingénieur à l'ESAIP d'Angers, après un bachelor Business Data Science. Je transforme des données en informations exploitables pour la décision en entreprise, et je vais jusqu'à la mise en service de l'outil. <b>Je recherche un stage de 2 mois à partir du 15 juin 2027.</b></p>
+    <div class="contact">
+      <span>Angers, France</span>
+      <span><a href="tel:+33774681753">+33 7 74 68 17 53</a></span>
+      <span><a href="mailto:ulrichcedricboa@gmail.com">ulrichcedricboa@gmail.com</a></span>
+      <span>Permis de travail en France · Mobile</span>
+    </div>
+    <div class="actions">
+      <a class="btn" href="assets/CV_BOA_Ulrich_Cedric.pdf" download>Télécharger le CV (PDF)</a>
+      <button class="btn ghost" type="button" id="print">Imprimer cette page</button>
+      <a class="btn ghost" href="index.html#experiences">Voir l'analyse détaillée de mes expériences</a>
+    </div>
+  </div>
+
+  <div class="cv">
+
+    <main>
+      <div class="cvblock">
+        <h2>Expériences professionnelles</h2>
+
+        <div class="job">
+          <div class="l1"><b>Stage développement et data — Smart Technology</b><span class="when">1<sup>er</sup> juil. au 1<sup>er</sup> sept. 2026 · Abidjan, Côte d'Ivoire</span></div>
+          <ul>
+            <li>Mise en production d'une plateforme commerciale interne, du suivi client à la livraison.</li>
+            <li>Mise en place des fondations d'un entrepôt de données.</li>
+            <li>Analyse et visualisation de données ; développement assisté par l'IA, chaque partie relue et comprise.</li>
+          </ul>
+        </div>
+
+        <div class="job">
+          <div class="l1"><b>Stage pilotage par la donnée — Safran Landing Systems</b><span class="when">4 avr. au 18 juil. 2025 · Vélizy-Villacoublay</span></div>
+          <ul>
+            <li>Mise en place d'indicateurs de compétence sous Power BI, du nettoyage des sources à la restitution.</li>
+            <li>Rédaction et validation des règles de calcul avec les responsables utilisateurs.</li>
+          </ul>
+        </div>
+
+        <div class="job">
+          <div class="l1"><b>Stage analyse de données — IMA, Institut de Mathématiques Appliquées, UCO Angers</b><span class="when">16 avr. au 26 juin 2024 · Angers</span></div>
+          <ul>
+            <li>Analyses de données et <i>text mining</i> sur des corpus textuels non structurés.</li>
+          </ul>
+        </div>
+
+        <div class="job">
+          <div class="l1"><b>Analyse de données commerciales — AGRIZONE, groupe Dubreuil</b><span class="when">Sept. à nov. 2023 · Angers</span></div>
+          <ul>
+            <li>Analyse de la base clients et produits ; aide à la décision sur la stratégie commerciale.</li>
+          </ul>
+        </div>
+
+        <div class="job">
+          <div class="l1"><b>Analyse de données commerciales — IRIGO</b><span class="when">Sept. à nov. 2023 · Angers</span></div>
+          <ul>
+            <li>Statistiques produits, prix et clients pour l'équipe commerciale.</li>
+          </ul>
+        </div>
+
+        <div class="job">
+          <div class="l1"><b>Gestionnaire de stock — station de lavage</b><span class="when">Juil. à août 2020 · Côte d'Ivoire</span></div>
+          <ul>
+            <li>Gestion de l'inventaire, des commandes et des fournisseurs pour assurer la disponibilité des produits.</li>
+            <li>Encadrement d'une équipe de 3 personnes : supervision, formation et évaluation des performances.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="cvblock">
+        <h2>Projets</h2>
+        <div class="job">
+          <div class="l1"><b>Budgy — application Android de suivi des dépenses</b><span class="when">Nov. à déc. 2026 · ESAIP, binôme</span></div>
+          <ul>
+            <li>Lecture du ticket de caisse hors ligne, reconstruction des lignes et parseur des tickets français.</li>
+            <li>Catégorisation automatique : dictionnaire local, mémoire des corrections, modèle en dernier recours.</li>
+            <li>Java, architecture MVVM, base Room chiffrée ; environ 5 900 lignes et 147 tests unitaires.</li>
+            <li><a href="projets/budgy/index.html">Étude de cas complète</a></li>
+          </ul>
+        </div>
+        <div class="job">
+          <div class="l1"><b>Ce site : carnet de compétences</b><span class="when">Déc. 2026</span></div>
+          <ul>
+            <li>Site statique accessible, thème clair et sombre, sans dépendance à un service tiers.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="cvblock">
+        <h2>Formation</h2>
+        <div class="job"><div class="l1"><b>Cycle ingénieur informatique et réseaux — ESAIP</b><span class="when">2025-2028 · Angers</span></div></div>
+        <div class="job"><div class="l1"><b>Échange universitaire Erasmus</b><span class="when">Févr. à juin 2026 · Bulgarie</span></div></div>
+        <div class="job"><div class="l1"><b>Bachelor Business Data Science — Université Catholique de l'Ouest</b><span class="when">2022-2025 · Angers</span></div></div>
+        <div class="job"><div class="l1"><b>Baccalauréat général — Cours Lamartine</b><span class="when">2021-2022 · Abidjan</span></div></div>
+      </div>
+
+      <div class="cvblock">
+        <h2>Engagement et vie associative</h2>
+        <div class="job">
+          <div class="l1"><b>Manager du comité d'organisation et du comité restauration</b><span class="when">Juil. 2022 · Cérémonie de remise des diplômes et bal de promotion</span></div>
+          <ul>
+            <li>Constitution et animation d'une équipe de 5 élèves, attribution des rôles et suivi de l'avancement.</li>
+            <li>Recherche d'un parrain et de sponsors pour le financement de l'événement.</li>
+          </ul>
+        </div>
+      </div>
+    </main>
+
+    <aside>
+      <div class="cvblock">
+        <h2>Compétences</h2>
+        <div class="skillgroup">
+          <h3>Données et décisionnel</h3>
+          <div class="bars">
+            <div class="bar"><span>SQL, modélisation</span><span class="t"><i style="width:75%"></i></span></div>
+            <div class="bar"><span>Power BI, DAX</span><span class="t"><i style="width:75%"></i></span></div>
+            <div class="bar"><span>Python, pandas</span><span class="t"><i style="width:70%"></i></span></div>
+            <div class="bar"><span>Excel</span><span class="t"><i style="width:85%"></i></span></div>
+            <div class="bar"><span>R, statistiques</span><span class="t"><i style="width:50%"></i></span></div>
+            <div class="bar"><span>Entrepôt de données</span><span class="t"><i style="width:45%"></i></span></div>
+            <div class="bar"><span>Machine learning</span><span class="t"><i style="width:45%"></i></span></div>
+          </div>
+        </div>
+        <div class="skillgroup">
+          <h3>Développement</h3>
+          <div class="bars">
+            <div class="bar"><span>Java, Android</span><span class="t"><i style="width:70%"></i></span></div>
+            <div class="bar"><span>Développement web</span><span class="t"><i style="width:55%"></i></span></div>
+            <div class="bar"><span>Tests, Git</span><span class="t"><i style="width:60%"></i></span></div>
+          </div>
+        </div>
+        <div class="skillgroup">
+          <h3>Méthode</h3>
+          <ul class="tight small muted">
+            <li>Recueil et cadrage du besoin</li>
+            <li>Dictionnaire d'indicateurs</li>
+            <li>Mise en production et recette</li>
+            <li>Documentation technique, UML</li>
+            <li>Amélioration continue des processus</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="cvblock">
+        <h2>Atouts</h2>
+        <ul class="tight small muted">
+          <li>Agile et orienté résultat</li>
+          <li>Proactif, capacité d'analyse et de synthèse</li>
+          <li>Rigoureux et créatif</li>
+          <li>Aisance relationnelle en environnement multiculturel</li>
+          <li>Encadrement de petite équipe</li>
+          <li>Travail sous pression, seul ou en équipe</li>
+        </ul>
+      </div>
+
+      <div class="cvblock">
+        <h2>Langues</h2>
+        <ul class="tight small muted">
+          <li>Français — langue maternelle</li>
+          <li>Anglais — B1, objectif B2 en 2027</li>
+        </ul>
+      </div>
+
+      <div class="cvblock">
+        <h2>Centres d'intérêt</h2>
+        <ul class="tight small muted">
+          <li>Football et jeux de football</li>
+          <li>Tennis de table</li>
+          <li>Scrabble</li>
+        </ul>
+      </div>
+    </aside>
+  </div>
+
+  <footer class="page">
+    <span>CV mis à jour en décembre 2026 · BOA Ulrich Cédric</span>
+    <span><a href="index.html">Carnet de compétences</a> · <a href="projets/budgy/index.html">Budgy</a></span>
+  </footer>
+</div>
+
+<script>
+(function(){
+  var root=document.documentElement, btn=document.getElementById('theme');
+  function dark(){return root.getAttribute('data-theme')==='dark';}
+  function label(){btn.textContent=dark()?'Thème clair':'Thème sombre';btn.setAttribute('aria-pressed',dark()?'true':'false');}
+  try{var s=localStorage.getItem('ppp-theme');if(s){root.setAttribute('data-theme',s);}}catch(e){}
+  label();
+  btn.addEventListener('click',function(){
+    var next=dark()?'light':'dark';
+    root.setAttribute('data-theme',next);
+    try{localStorage.setItem('ppp-theme',next);}catch(e){}
+    label();
+  });
+  document.getElementById('print').addEventListener('click',function(){window.print();});
+})();
+</script>
+</body>
+</html>
